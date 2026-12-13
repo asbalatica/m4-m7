@@ -54,13 +54,13 @@ We have found a proof using [Zhou's modular parametrisations](https://arxiv.org/
 
 Using a dual variant of Brunault--Zudilin method, we were able to reduce the $m_7$ to a difference of double integrals involving the same pair of Eisenstein series, together with zeta values. Borisov–Gunnells relations evaluate the differences. The $\zeta(3)$ and $\zeta(7)$ terms cancel, leaving the formula above.
 
-This dual variant of the Brunault–Zudilin method was originally designed to prove all conjectural identities of [Francis Brown’s conjectural identities](https://arxiv.org/abs/1904.00179) for double Eisenstein values. These include formulas expressing double $L$-values of Eisenstein series in terms of multiple zeta values.
+This dual variant of the Brunault–-Zudilin method was originally designed to prove all conjectural identities of [Francis Brown’s conjectural identities](https://arxiv.org/abs/1904.00179) for double Eisenstein values. These include formulas expressing double $L$-values of Eisenstein series in terms of multiple zeta values.
 
 ## AI disclosure
 
 The authors of the $m_4$ paper conceived the main ideas and devised the proof strategy. AI tools helped to work out many of the technical details, coding and numerical verifications.
 
-The authors of the $m_7$ paper developed the dual variant of the Brunault–Zudilin method. Its generalisations, including the extension to three variables were obtained with the help of AI. AI also help to correct some of the finite parts evaluations that arise in the proof.
+The authors of the $m_7$ paper came up with the idea of the dual variant of the Brunault–Zudilin method. Its generalisations, including the extension to three variables were obtained with the help of AI. AI also help to compute and correct some of the finite parts evaluations that arise in the proof.
 
 For both projects, AI tools wrote the Lean code and the computational scripts. 
 
@@ -105,7 +105,7 @@ $$
 
 For the first equality, we apply [Brown's completion](m4/lean/M4/Brown.lean) to the [double Eisenstein integral](m4/lean/M4/Level.lean). At $\rho$ the logarithm of the modular unit vanishes, so the mixed product drops out. This gives the first equality in [`mahler_primitive`](m4/lean/M4/Proof.lean).
 
-For the second equality, we [reduce the graph value to two single lattice sums](m4/lean/M4/Proof.lean) and identify their combination by a harmonic theta series identity. The [Sturm bound at level 60](m4/lean/M4/Theta.lean) reduces that identity to equality of the coefficients through degree 36. Summing the corresponding Dirichlet series gives [`primitive_L`](m4/lean/M4/Proof.lean). Substitution into the first equality proves [`M4.m4`](m4/lean/M4/Proof.lean).
+For the second equality, we [reduce the graph value to two single lattice sums](m4/lean/M4/Proof.lean) and identify their combination by a CM theta series identity. The [Sturm bound at level 60](m4/lean/M4/Theta.lean) reduces that identity to equality of the coefficients through degree 36. Summing the corresponding Dirichlet series gives [`primitive_L`](m4/lean/M4/Proof.lean). Substitution into the first equality proves [`M4.m4`](m4/lean/M4/Proof.lean).
 
 [Sage](m4/lean/verify.py) checks the theta coefficients as well as the 101 substitutions and 68 scalar distribution relations used in the lattice reduction. The Lean argument `SageChecks` records these finite statements.
 
@@ -119,14 +119,14 @@ $$
 m_7=8960\pi(T_1-8T_2)+\frac{7\zeta(5)}{2\pi^4}+\frac{45\zeta(7)}{4\pi^6}.
 $$
 
-To evaluate $T_1-8T_2$, we [combine the elliptic moment identities](m7/lean/M7/Dual.lean) with the weights in [111.txt](m7/111.txt) and [122.txt](m7/122.txt). Each triple reduces to a difference of two double Eisenstein integrals and explicit zeta values. We evaluate the differences by [Mellin transformation](m7/lean/M7/Mellin.lean). The $\zeta(3)$ terms cancel in $T_1$, and the [two evaluations](m7/lean/M7.lean) give
+To evaluate $T_1-8T_2$, we [combine the identities](m7/lean/M7/Dual.lean) with the weights in [111.txt](m7/111.txt) and [122.txt](m7/122.txt). Each triple reduces to a difference of two double Eisenstein integrals and explicit zeta values. We evaluate the differences by [Mellin transformation](m7/lean/M7/Mellin.lean). The $\zeta(3)$ terms cancel in $T_1$, and the [two evaluations](m7/lean/M7.lean) give
 
 $$
 T_1-8T_2=\frac{135}{224\pi^9}L(f_6,7)
 +\frac{7\zeta(5)}{4608\pi^5}-\frac{9\zeta(7)}{7168\pi^7}.
 $$
 
-Substituting into the walk formula cancels the $\zeta(7)$ terms and proves [`M7.m7`](m7/lean/M7.lean).
+Substituting into the original formula cancels the $\zeta(7)$ terms and proves [`M7.m7`](m7/lean/M7.lean).
 
 [Sage](m7/sage_certificate.py) constructs the two rational matrices from the elliptic moments. [Lean](m7/lean/M7/Replay.lean) checks both matrix products, including the cancellation of every unwanted term.
 
