@@ -98,9 +98,9 @@ We prove the analytic lemmas in the paper on $m_4$ and use their statements as e
 Let $\mathcal G$ denote the linear combination of modular graph functions defined in [`Graph.primitive`](m4/lean/M4/Graphs.lean). At the CM point $\rho=i/\sqrt{15}$ we obtain two identities.
 
 $$
-m_4=\frac{6}{5\sqrt{15}\,\pi^5}\operatorname{Re}\mathcal G(\rho),
+m_4=\frac{6}{5\sqrt{15}\,\pi^5}\Re\mathcal G(\rho),
 \qquad
-\operatorname{Re}\mathcal G(\rho)=\frac{16875}{32}L(f_{15},4).
+\Re\mathcal G(\rho)=\frac{16875}{32}L(f_{15},4).
 $$
 
 For the first equality, we apply [Brown's completion](m4/lean/M4/Brown.lean) to the [double Eisenstein integral](m4/lean/M4/Level.lean). At $\rho$ the logarithm of the modular unit vanishes, so the mixed product drops out. This gives the first equality in [`mahler_primitive`](m4/lean/M4/Proof.lean).
