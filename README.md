@@ -58,9 +58,9 @@ This dual variant of the Brunault–-Zudilin method was originally designed to p
 
 ## AI disclosure
 
-The authors of the $m_4$ paper conceived the main ideas and devised the proof strategy. AI tools helped to work out many of the technical details, coding and numerical verifications.
+The authors conceived the main ideas and devised the proof strategy. AI tools helped to work out many of the technical details, coding and numerical verifications.
 
-The authors of the $m_7$ paper came up with the idea of the dual variant of the Brunault–Zudilin method. Its generalisations, including the extension to three variables were obtained with the help of AI. AI also help to compute and correct some of the finite parts evaluations that arise in the proof.
+The modular parametrisation of $m_7$ is obtained with AI assistance. The authors came up with the idea of the dual variant of the Brunault–Zudilin method. Its generalisations, including the extension to three variables were obtained with the help of AI. AI also help to compute and correct some of the finite parts evaluations that arise in the proof.
 
 For both projects, AI tools wrote the Lean code and the computational scripts. 
 
