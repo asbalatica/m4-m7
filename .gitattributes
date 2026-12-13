@@ -1,0 +1,2 @@
+# The Sage verifier compares the SHA-256 digest of solve-m4.sage.
+* text=auto eol=lf

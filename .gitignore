@@ -1,0 +1,5 @@
+.lake/
+__pycache__/
+*.py[cod]
+*.sage.py
+/m4/result/m4_H_proof_verification.json
