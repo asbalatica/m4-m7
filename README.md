@@ -8,7 +8,7 @@ $$
 
 In the present circumstances, we have to release our Lean formalisations and SageMath certificates for $m_4$ and $m_7$ before the papers are complete. We describe [how the proofs are formalised](#how-the-proofs-are-formalised) below.
 
-Our proofs rely on several theories with many technical details. We have therefore had to omit some of the analytic arguments from the current Lean formalisations. All the arguments will be given in the futural manuscripts.
+Our proofs rely on several theories with many technical details. We have therefore had to omit some of the analytic arguments from the current Lean formalisations. All these arguments will be given in the futural manuscripts.
 
 Please feel free to contact us for further details of the proofs or for an update on the status of the manuscripts.
 
@@ -98,7 +98,7 @@ We prove the analytic lemmas in the paper on $m_4$ and use their statements as e
 Let $\mathcal G$ denote the linear combination of modular graph functions defined in [`Graph.primitive`](m4/lean/M4/Graphs.lean). At the CM point $\rho=i/\sqrt{15}$ we obtain two identities.
 
 $$
-m_4=\frac{6}{5\sqrt{15}\,\pi^5}\Re\mathcal G(\rho),
+m_4=\frac{6}{5\sqrt{15}\pi^5}\Re\mathcal G(\rho),
 \qquad
 \Re\mathcal G(\rho)=\frac{16875}{32}L(f_{15},4).
 $$
