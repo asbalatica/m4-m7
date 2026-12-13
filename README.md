@@ -50,7 +50,7 @@ $$
 
 Matuzas reported a numerical discrepancy of less than $10^{-84}$ between the two sides. He writes $m_8$ for this measure because he counts the eight summands.
 
-We have found a proof using [Zhou's modular parametrisations](https://arxiv.org/abs/1911.04141) and a dual variant of the [Brunault–Zudilin method](https://arxiv.org/abs/2303.15554). We begin with the eight-step planar walk. A Wick rotation and a regularised Plancherel formula for the Hankel transform allow us to apply Zhou's parametrisations. This gives two triple Eisenstein integrals between cusps, both of weights $(2,4,4)$, with Mellin indices $(1,1,1)$ and $(1,2,2)$.
+We have found a proof using [Zhou's modular parametrisations](https://arxiv.org/abs/1911.04141) and a dual variant of the [Brunault–Zudilin method](https://arxiv.org/abs/2303.15554). We begin with the eight-step planar walk. Use Zhou's parametrisations regularisely, we are capable to write $m_7$ as two triple Eisenstein values, both of weights $(2,4,4)$, with Mellin indices $(1,1,1)$ and $(1,2,2)$.
 
 Using a dual variant of Brunault--Zudilin method, we were able to reduce the $m_7$ to a difference of double integrals involving the same pair of Eisenstein series, together with zeta values. Borisov–Gunnells relations evaluate the differences. The $\zeta(3)$ and $\zeta(7)$ terms cancel, leaving the formula above.
 
