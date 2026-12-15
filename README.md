@@ -68,7 +68,7 @@ For both projects, AI tools wrote the Lean code and the computational scripts.
 
 We share the same concerns expressed in [*A Severe Misalignment of AI in Mathematics*](https://www.mathandai.org/), signed by numerous Fields medallists, and in the [Leiden Declaration on Artificial Intelligence and Mathematics](https://leidendeclaration.ai/). 
 
-We have no wish to contribute to the growing volume of hastily produced AI-generated mathematics. We would like to take the time to inspect the technical details, develope general theories and tools, convey the strategies to the readers, bring out the beautiful ideas behind the proofs. We believe that the elegance of a mathemtical work matters in its own right, and that the processes of refining a proof, a theory and a paper are themselves essential parts of doing mathematics.
+We have no wish to contribute to the growing volume of hastily produced AI-generated mathematics. We would like to take the time to inspect the technical details, develop general theories and tools, convey the strategies to the readers, bring out the beautiful ideas behind the proofs. We believe that the elegance of a mathematical work matters in its own right, and that the processes of refining a proof, a theory and a paper are themselves essential parts of doing mathematics.
 
 ## How the proofs are formalised
 
